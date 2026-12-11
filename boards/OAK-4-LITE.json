@@ -1,0 +1,92 @@
+{
+    "board_config": {
+        "name": "OAK-4-LITE",
+        "revision": "P0D1",
+        "cameras": {
+            "CAM_A": {
+                "name": "rgb",
+                "hfov": 68.7938,
+                "type": "color"
+            },
+            "CAM_B": {
+                "name": "left",
+                "hfov": 71.86,
+                "type": "mono",
+                "calib_model": "perspective_TILTED",
+                "extrinsics": {
+                    "to_cam": "CAM_C",
+                    "specTranslation": {
+                        "x": -7.502391,
+                        "y": 0.0,
+                        "z": 0
+                    },
+                    "rotation": {
+                        "r": 0,
+                        "p": 0,
+                        "y": 0
+                    }
+                }
+            },
+            "CAM_C": {
+                "name": "right",
+                "hfov": 71.86,
+                "type": "mono",
+                "calib_model": "perspective_TILTED",
+                "extrinsics": {
+                    "to_cam": "CAM_A",
+                    "specTranslation": {
+                        "x": 3.75,
+                        "y": 0,
+                        "z": 0
+                    },
+                    "rotation":{
+                        "r": 0,
+                        "p": 0,
+                        "y": 0
+                    }
+                }
+            }
+        },
+        "stereo_config": {
+            "left_cam": "CAM_B",
+            "right_cam": "CAM_C"
+        },
+        "imuExtrinsics":
+        {   
+            "sensors":{ 
+                "LSM6DSV": {
+                    "name" : "LSM6DSOX",
+                    "extrinsics": {
+                        "to_cam": "CAM_A",
+                        "specTranslation": {
+                            "x": -5.35,
+                            "y": 0.7792,
+                            "z": 0.0
+                            },
+                        "rotationMatrix": [
+                            [1, 0, 0],
+                            [0, 1, 0],
+                            [0, 0, 1]
+                            ]
+                    }
+                },
+                "AK099": {
+                    "name" : "AK09916",
+                    "extrinsics": { 
+                        "to_cam": "CAM_A",
+                        "specTranslation": {
+                            "x": -4.8,
+                            "y": 1.45518,
+                            "z": 0.0
+                            },
+                        "rotationMatrix": [
+                            [1, 0, 0],
+                            [0, 1, 0],
+                            [0, 0, 1]
+                            ]
+                    }
+                }
+            }
+        }
+    }
+}
