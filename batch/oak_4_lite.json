@@ -1,0 +1,794 @@
+{
+    "title": "OAK-4-LITE",
+    "description": "OAK-4-LITE",
+    "image": "images/oak_4_lite.jpg",
+    "test_type": "OAK-4-LITE",
+    "os": "PRODUCTION/luxonis_os_rvc4-1.47.0.tar.xz",
+    "options": {
+        "imu": true,
+        "platform": "rvc4",
+        "button_gpio": 133,
+        "environment": {
+            "flashing": "dai_v3",
+            "testing": "dai_v3"
+        },
+        "ssh_password": "oelinux123",
+        "flash_mac_address": {
+            "generating_method": "database_sourced",
+            "config": {
+                "prefix": "44:A9:2C:30:70:00",
+                "prefix_bits": 36,
+                "region_id": "RVC4_OAK-4-LITE_01"
+            }
+        }
+    },
+    "test_suite_details": {
+        "OAK_4_LITE_POE_generic": {
+            "test_suite_mode": "functional-test"
+        },
+        "OAK_4_LITE_USB_generic": {
+            "test_suite_mode": "functional-test"
+        },
+        "OAK_4_LITE_TOF_POE_generic": {
+            "test_suite_mode": "functional-test"
+        },
+        "OAK_4_LITE_TOF_USB_generic": {
+            "test_suite_mode": "functional-test"
+        },
+        "TESTBED_OAK_4_LITE_POE_generic": {
+            "test_suite_mode": "functional-test"
+        },
+        "TESTBED_OAK_4_LITE_USB_generic": {
+            "test_suite_mode": "functional-test"
+        },
+        "TESTBED_OAK_4_LITE_TOF_POE_generic": {
+            "test_suite_mode": "functional-test"
+        },
+        "TESTBED_OAK_4_LITE_TOF_USB_generic": {
+            "test_suite_mode": "functional-test"
+        },
+        "BURNIN_OAK_4_LITE_POE_generic": {
+            "test_suite_mode": "burn-in"
+        },
+        "BURNIN_OAK_4_LITE_USB_generic": {
+            "test_suite_mode": "burn-in"
+        },
+        "BURNIN_OAK_4_LITE_TOF_POE_generic": {
+            "test_suite_mode": "burn-in"
+        },
+        "BURNIN_OAK_4_LITE_TOF_USB_generic": {
+            "test_suite_mode": "burn-in"
+        }
+    },
+    "variants": [
+        {
+            "title": "OAK-4-LITE-AF-POE (PA9496-ASM P3D1)",
+            "description": "OAK-4-LITE-AF-POE",
+            "eeprom": "eeprom/PA9496_ASM_P3D1_oak_4_lite_af_poe.json",
+            "cdt": "OAK4-LITE-STD_R1",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_POE_generic",
+                "OAK_4_LITE_POE_generic",
+                "BURNIN_OAK_4_LITE_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-FF-POE (PA9496-ASM P3D1)",
+            "description": "OAK-4-LITE-FF-POE",
+            "eeprom": "eeprom/PA9496_ASM_P3D1_oak_4_lite_ff_poe.json",
+            "cdt": "OAK4-LITE-STD_R1",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_POE_generic",
+                "OAK_4_LITE_POE_generic",
+                "BURNIN_OAK_4_LITE_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-W-POE (PA9496-ASM P3D1)",
+            "description": "OAK-4-LITE-W-POE",
+            "eeprom": "eeprom/PA9496_ASM_P3D1_oak_4_lite_w_poe.json",
+            "cdt": "OAK4-LITE-STD_R1",
+            "board_config_file": "OAK-4-LITE-W.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_POE_generic",
+                "OAK_4_LITE_POE_generic",
+                "BURNIN_OAK_4_LITE_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-AF-USB (PA9496-ASM P3D1)",
+            "description": "OAK-4-LITE-AF-USB",
+            "eeprom": "eeprom/PA9496_ASM_P3D1_oak_4_lite_af_usb.json",
+            "cdt": "OAK4-LITE-STD_R1",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_USB_generic",
+                "OAK_4_LITE_USB_generic",
+                "BURNIN_OAK_4_LITE_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-FF-USB (PA9496-ASM P3D1)",
+            "description": "OAK-4-LITE-FF-USB",
+            "eeprom": "eeprom/PA9496_ASM_P3D1_oak_4_lite_ff_usb.json",
+            "cdt": "OAK4-LITE-STD_R1",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_USB_generic",
+                "OAK_4_LITE_USB_generic",
+                "BURNIN_OAK_4_LITE_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-W-USB (PA9496-ASM P3D1)",
+            "description": "OAK-4-LITE-W-USB",
+            "eeprom": "eeprom/PA9496_ASM_P3D1_oak_4_lite_w_usb.json",
+            "cdt": "OAK4-LITE-STD_R1",
+            "board_config_file": "OAK-4-LITE-W.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_USB_generic",
+                "OAK_4_LITE_USB_generic",
+                "BURNIN_OAK_4_LITE_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-PRO-AF-POE (PA9496-ASM P3D1)",
+            "description": "OAK-4-LITE-PRO-AF-POE",
+            "eeprom": "eeprom/PA9496_ASM_P3D1_oak_4_lite_pro_af_poe.json",
+            "cdt": "OAK4-LITE-PRO_R1",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_POE_generic",
+                "OAK_4_LITE_POE_generic",
+                "BURNIN_OAK_4_LITE_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-PRO-FF-POE (PA9496-ASM P3D1)",
+            "description": "OAK-4-LITE-PRO-FF-POE",
+            "eeprom": "eeprom/PA9496_ASM_P3D1_oak_4_lite_pro_ff_poe.json",
+            "cdt": "OAK4-LITE-PRO_R1",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_POE_generic",
+                "OAK_4_LITE_POE_generic",
+                "BURNIN_OAK_4_LITE_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-PRO-W-POE (PA9496-ASM P3D1)",
+            "description": "OAK-4-LITE-PRO-W-POE",
+            "eeprom": "eeprom/PA9496_ASM_P3D1_oak_4_lite_pro_w_poe.json",
+            "cdt": "OAK4-LITE-PRO_R1",
+            "board_config_file": "OAK-4-LITE-W.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_POE_generic",
+                "OAK_4_LITE_POE_generic",
+                "BURNIN_OAK_4_LITE_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-PRO-AF-USB (PA9496-ASM P3D1)",
+            "description": "OAK-4-LITE-PRO-AF-USB",
+            "eeprom": "eeprom/PA9496_ASM_P3D1_oak_4_lite_pro_af_usb.json",
+            "cdt": "OAK4-LITE-PRO_R1",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_USB_generic",
+                "OAK_4_LITE_USB_generic",
+                "BURNIN_OAK_4_LITE_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-PRO-FF-USB (PA9496-ASM P3D1)",
+            "description": "OAK-4-LITE-PRO-FF-USB",
+            "eeprom": "eeprom/PA9496_ASM_P3D1_oak_4_lite_pro_ff_usb.json",
+            "cdt": "OAK4-LITE-PRO_R1",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_USB_generic",
+                "OAK_4_LITE_USB_generic",
+                "BURNIN_OAK_4_LITE_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-PRO-W-USB (PA9496-ASM P3D1)",
+            "description": "OAK-4-LITE-PRO-W-USB",
+            "eeprom": "eeprom/PA9496_ASM_P3D1_oak_4_lite_pro_w_usb.json",
+            "cdt": "OAK4-LITE-PRO_R1",
+            "board_config_file": "OAK-4-LITE-W.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_USB_generic",
+                "OAK_4_LITE_USB_generic",
+                "BURNIN_OAK_4_LITE_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-TOF-AF-POE (PA9496-ASM P3D1)",
+            "description": "OAK-4-LITE-TOF-AF-POE",
+            "eeprom": "eeprom/PA9496_ASM_P3D1_oak_4_lite_tof_af_poe.json",
+            "cdt": "OAK4-LITE-TOF_R1",
+            "board_config_file": "OAK-4-LITE-TOF.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_TOF_POE_generic",
+                "OAK_4_LITE_TOF_POE_generic",
+                "BURNIN_OAK_4_LITE_TOF_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-TOF-FF-POE (PA9496-ASM P3D1)",
+            "description": "OAK-4-LITE-TOF-FF-POE",
+            "eeprom": "eeprom/PA9496_ASM_P3D1_oak_4_lite_tof_ff_poe.json",
+            "cdt": "OAK4-LITE-TOF_R1",
+            "board_config_file": "OAK-4-LITE-TOF.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_TOF_POE_generic",
+                "OAK_4_LITE_TOF_POE_generic",
+                "BURNIN_OAK_4_LITE_TOF_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-TOF-W-POE (PA9496-ASM P3D1)",
+            "description": "OAK-4-LITE-TOF-W-POE",
+            "eeprom": "eeprom/PA9496_ASM_P3D1_oak_4_lite_tof_w_poe.json",
+            "cdt": "OAK4-LITE-TOF_R1",
+            "board_config_file": "OAK-4-LITE-TOF-W.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_TOF_POE_generic",
+                "OAK_4_LITE_TOF_POE_generic",
+                "BURNIN_OAK_4_LITE_TOF_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-TOF-AF-USB (PA9496-ASM P3D1)",
+            "description": "OAK-4-LITE-TOF-AF-USB",
+            "eeprom": "eeprom/PA9496_ASM_P3D1_oak_4_lite_tof_af_usb.json",
+            "cdt": "OAK4-LITE-TOF_R1",
+            "board_config_file": "OAK-4-LITE-TOF.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_TOF_USB_generic",
+                "OAK_4_LITE_TOF_USB_generic",
+                "BURNIN_OAK_4_LITE_TOF_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-TOF-FF-USB (PA9496-ASM P3D1)",
+            "description": "OAK-4-LITE-TOF-FF-USB",
+            "eeprom": "eeprom/PA9496_ASM_P3D1_oak_4_lite_tof_ff_usb.json",
+            "cdt": "OAK4-LITE-TOF_R1",
+            "board_config_file": "OAK-4-LITE-TOF.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_TOF_USB_generic",
+                "OAK_4_LITE_TOF_USB_generic",
+                "BURNIN_OAK_4_LITE_TOF_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-TOF-W-USB (PA9496-ASM P3D1)",
+            "description": "OAK-4-LITE-TOF-W-USB",
+            "eeprom": "eeprom/PA9496_ASM_P3D1_oak_4_lite_tof_w_usb.json",
+            "cdt": "OAK4-LITE-TOF_R1",
+            "board_config_file": "OAK-4-LITE-TOF-W.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_TOF_USB_generic",
+                "OAK_4_LITE_TOF_USB_generic",
+                "BURNIN_OAK_4_LITE_TOF_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-AF-POE (PA9496-ASM P2D0)",
+            "description": "OAK-4-LITE-AF-POE",
+            "eeprom": "eeprom/PA9496_ASM_P2D0_oak_4_lite_af_poe.json",
+            "cdt": "OAK4-LITE-STD_R1",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_POE_generic",
+                "OAK_4_LITE_POE_generic",
+                "BURNIN_OAK_4_LITE_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-FF-POE (PA9496-ASM P2D0)",
+            "description": "OAK-4-LITE-FF-POE",
+            "eeprom": "eeprom/PA9496_ASM_P2D0_oak_4_lite_ff_poe.json",
+            "cdt": "OAK4-LITE-STD_R1",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_POE_generic",
+                "OAK_4_LITE_POE_generic",
+                "BURNIN_OAK_4_LITE_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-W-POE (PA9496-ASM P2D0)",
+            "description": "OAK-4-LITE-W-POE",
+            "eeprom": "eeprom/PA9496_ASM_P2D0_oak_4_lite_w_poe.json",
+            "cdt": "OAK4-LITE-STD_R1",
+            "board_config_file": "OAK-4-LITE-W.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_POE_generic",
+                "OAK_4_LITE_POE_generic",
+                "BURNIN_OAK_4_LITE_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-AF-USB (PA9496-ASM P2D0)",
+            "description": "OAK-4-LITE-AF-USB",
+            "eeprom": "eeprom/PA9496_ASM_P2D0_oak_4_lite_af_usb.json",
+            "cdt": "OAK4-LITE-STD_R1",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_USB_generic",
+                "OAK_4_LITE_USB_generic",
+                "BURNIN_OAK_4_LITE_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-FF-USB (PA9496-ASM P2D0)",
+            "description": "OAK-4-LITE-FF-USB",
+            "eeprom": "eeprom/PA9496_ASM_P2D0_oak_4_lite_ff_usb.json",
+            "cdt": "OAK4-LITE-STD_R1",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_USB_generic",
+                "OAK_4_LITE_USB_generic",
+                "BURNIN_OAK_4_LITE_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-W-USB (PA9496-ASM P2D0)",
+            "description": "OAK-4-LITE-W-USB",
+            "eeprom": "eeprom/PA9496_ASM_P2D0_oak_4_lite_w_usb.json",
+            "cdt": "OAK4-LITE-STD_R1",
+            "board_config_file": "OAK-4-LITE-W.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_USB_generic",
+                "OAK_4_LITE_USB_generic",
+                "BURNIN_OAK_4_LITE_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-PRO-AF-POE (PA9496-ASM P2D0)",
+            "description": "OAK-4-LITE-PRO-AF-POE",
+            "eeprom": "eeprom/PA9496_ASM_P2D0_oak_4_lite_pro_af_poe.json",
+            "cdt": "OAK4-LITE-PRO_R1",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_POE_generic",
+                "OAK_4_LITE_POE_generic",
+                "BURNIN_OAK_4_LITE_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-PRO-FF-POE (PA9496-ASM P2D0)",
+            "description": "OAK-4-LITE-PRO-FF-POE",
+            "eeprom": "eeprom/PA9496_ASM_P2D0_oak_4_lite_pro_ff_poe.json",
+            "cdt": "OAK4-LITE-PRO_R1",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_POE_generic",
+                "OAK_4_LITE_POE_generic",
+                "BURNIN_OAK_4_LITE_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-PRO-W-POE (PA9496-ASM P2D0)",
+            "description": "OAK-4-LITE-PRO-W-POE",
+            "eeprom": "eeprom/PA9496_ASM_P2D0_oak_4_lite_pro_w_poe.json",
+            "cdt": "OAK4-LITE-PRO_R1",
+            "board_config_file": "OAK-4-LITE-W.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_POE_generic",
+                "OAK_4_LITE_POE_generic",
+                "BURNIN_OAK_4_LITE_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-PRO-AF-USB (PA9496-ASM P2D0)",
+            "description": "OAK-4-LITE-PRO-AF-USB",
+            "eeprom": "eeprom/PA9496_ASM_P2D0_oak_4_lite_pro_af_usb.json",
+            "cdt": "OAK4-LITE-PRO_R1",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_USB_generic",
+                "OAK_4_LITE_USB_generic",
+                "BURNIN_OAK_4_LITE_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-PRO-FF-USB (PA9496-ASM P2D0)",
+            "description": "OAK-4-LITE-PRO-FF-USB",
+            "eeprom": "eeprom/PA9496_ASM_P2D0_oak_4_lite_pro_ff_usb.json",
+            "cdt": "OAK4-LITE-PRO_R1",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_USB_generic",
+                "OAK_4_LITE_USB_generic",
+                "BURNIN_OAK_4_LITE_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-PRO-W-USB (PA9496-ASM P2D0)",
+            "description": "OAK-4-LITE-PRO-W-USB",
+            "eeprom": "eeprom/PA9496_ASM_P2D0_oak_4_lite_pro_w_usb.json",
+            "cdt": "OAK4-LITE-PRO_R1",
+            "board_config_file": "OAK-4-LITE-W.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_USB_generic",
+                "OAK_4_LITE_USB_generic",
+                "BURNIN_OAK_4_LITE_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-TOF-AF-POE (PA9496-ASM P2D0)",
+            "description": "OAK-4-LITE-TOF-AF-POE",
+            "eeprom": "eeprom/PA9496_ASM_P2D0_oak_4_lite_tof_af_poe.json",
+            "cdt": "OAK4-LITE-TOF_R1",
+            "board_config_file": "OAK-4-LITE-TOF.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_TOF_POE_generic",
+                "OAK_4_LITE_TOF_POE_generic",
+                "BURNIN_OAK_4_LITE_TOF_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-TOF-FF-POE (PA9496-ASM P2D0)",
+            "description": "OAK-4-LITE-TOF-FF-POE",
+            "eeprom": "eeprom/PA9496_ASM_P2D0_oak_4_lite_tof_ff_poe.json",
+            "cdt": "OAK4-LITE-TOF_R1",
+            "board_config_file": "OAK-4-LITE-TOF.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_TOF_POE_generic",
+                "OAK_4_LITE_TOF_POE_generic",
+                "BURNIN_OAK_4_LITE_TOF_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-TOF-W-POE (PA9496-ASM P2D0)",
+            "description": "OAK-4-LITE-TOF-W-POE",
+            "eeprom": "eeprom/PA9496_ASM_P2D0_oak_4_lite_tof_w_poe.json",
+            "cdt": "OAK4-LITE-TOF_R1",
+            "board_config_file": "OAK-4-LITE-TOF-W.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_TOF_POE_generic",
+                "OAK_4_LITE_TOF_POE_generic",
+                "BURNIN_OAK_4_LITE_TOF_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-TOF-AF-USB (PA9496-ASM P2D0)",
+            "description": "OAK-4-LITE-TOF-AF-USB",
+            "eeprom": "eeprom/PA9496_ASM_P2D0_oak_4_lite_tof_af_usb.json",
+            "cdt": "OAK4-LITE-TOF_R1",
+            "board_config_file": "OAK-4-LITE-TOF.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_TOF_USB_generic",
+                "OAK_4_LITE_TOF_USB_generic",
+                "BURNIN_OAK_4_LITE_TOF_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-TOF-FF-USB (PA9496-ASM P2D0)",
+            "description": "OAK-4-LITE-TOF-FF-USB",
+            "eeprom": "eeprom/PA9496_ASM_P2D0_oak_4_lite_tof_ff_usb.json",
+            "cdt": "OAK4-LITE-TOF_R1",
+            "board_config_file": "OAK-4-LITE-TOF.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_TOF_USB_generic",
+                "OAK_4_LITE_TOF_USB_generic",
+                "BURNIN_OAK_4_LITE_TOF_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-TOF-W-USB (PA9496-ASM P2D0)",
+            "description": "OAK-4-LITE-TOF-W-USB",
+            "eeprom": "eeprom/PA9496_ASM_P2D0_oak_4_lite_tof_w_usb.json",
+            "cdt": "OAK4-LITE-TOF_R1",
+            "board_config_file": "OAK-4-LITE-TOF-W.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_TOF_USB_generic",
+                "OAK_4_LITE_TOF_USB_generic",
+                "BURNIN_OAK_4_LITE_TOF_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-AF-POE (PA9496-ASM P0D1)",
+            "description": "OAK-4-LITE-AF-POE",
+            "eeprom": "eeprom/PA9496_ASM_P0D1_oak_4_lite_af_poe.json",
+            "cdt": "OAK4-LITE-POE_R0",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_POE_generic",
+                "OAK_4_LITE_POE_generic",
+                "BURNIN_OAK_4_LITE_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-FF-POE (PA9496-ASM P0D1)",
+            "description": "OAK-4-LITE-FF-POE",
+            "eeprom": "eeprom/PA9496_ASM_P0D1_oak_4_lite_ff_poe.json",
+            "cdt": "OAK4-LITE-POE_R0",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_POE_generic",
+                "OAK_4_LITE_POE_generic",
+                "BURNIN_OAK_4_LITE_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-W-POE (PA9496-ASM P0D1)",
+            "description": "OAK-4-LITE-W-POE",
+            "eeprom": "eeprom/PA9496_ASM_P0D1_oak_4_lite_w_poe.json",
+            "cdt": "OAK4-LITE-POE_R0",
+            "board_config_file": "OAK-4-LITE-W.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_POE_generic",
+                "OAK_4_LITE_POE_generic",
+                "BURNIN_OAK_4_LITE_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-PRO-AF-POE (PA9496-ASM P0D1)",
+            "description": "OAK-4-LITE-PRO-AF-POE",
+            "eeprom": "eeprom/PA9496_ASM_P0D1_oak_4_lite_pro_af_poe.json",
+            "cdt": "OAK4-LITE-POE_R0",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_POE_generic",
+                "OAK_4_LITE_POE_generic",
+                "BURNIN_OAK_4_LITE_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-PRO-FF-POE (PA9496-ASM P0D1)",
+            "description": "OAK-4-LITE-PRO-FF-POE",
+            "eeprom": "eeprom/PA9496_ASM_P0D1_oak_4_lite_pro_ff_poe.json",
+            "cdt": "OAK4-LITE-POE_R0",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_POE_generic",
+                "OAK_4_LITE_POE_generic",
+                "BURNIN_OAK_4_LITE_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-PRO-W-POE (PA9496-ASM P0D1)",
+            "description": "OAK-4-LITE-PRO-W-POE",
+            "eeprom": "eeprom/PA9496_ASM_P0D1_oak_4_lite_pro_w_poe.json",
+            "cdt": "OAK4-LITE-POE_R0",
+            "board_config_file": "OAK-4-LITE-W.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_POE_generic",
+                "OAK_4_LITE_POE_generic",
+                "BURNIN_OAK_4_LITE_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-TOF-AF-POE (PA9496-ASM P0D1)",
+            "description": "OAK-4-LITE-TOF-AF-POE",
+            "eeprom": "eeprom/PA9496_ASM_P0D1_oak_4_lite_tof_af_poe.json",
+            "cdt": "OAK4-LITE-POE_R0",
+            "board_config_file": "OAK-4-LITE-TOF.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_TOF_POE_generic",
+                "OAK_4_LITE_TOF_POE_generic",
+                "BURNIN_OAK_4_LITE_TOF_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-TOF-FF-POE (PA9496-ASM P0D1)",
+            "description": "OAK-4-LITE-TOF-FF-POE",
+            "eeprom": "eeprom/PA9496_ASM_P0D1_oak_4_lite_tof_ff_poe.json",
+            "cdt": "OAK4-LITE-POE_R0",
+            "board_config_file": "OAK-4-LITE-TOF.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_TOF_POE_generic",
+                "OAK_4_LITE_TOF_POE_generic",
+                "BURNIN_OAK_4_LITE_TOF_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-TOF-W-POE (PA9496-ASM P0D1)",
+            "description": "OAK-4-LITE-TOF-W-POE",
+            "eeprom": "eeprom/PA9496_ASM_P0D1_oak_4_lite_tof_w_poe.json",
+            "cdt": "OAK4-LITE-POE_R0",
+            "board_config_file": "OAK-4-LITE-TOF-W.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_TOF_POE_generic",
+                "OAK_4_LITE_TOF_POE_generic",
+                "BURNIN_OAK_4_LITE_TOF_POE_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-LITE-AF-USB (PA9496-ASM P0D1)",
+            "description": "OAK-4-LITE-AF-USB",
+            "eeprom": "eeprom/PA9496_ASM_P0D1_oak_4_lite_af_usb.json",
+            "cdt": "OAK4-LITE-USB_R0",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_USB_generic",
+                "OAK_4_LITE_USB_generic",
+                "BURNIN_OAK_4_LITE_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-FF-USB (PA9496-ASM P0D1)",
+            "description": "OAK-4-LITE-FF-USB",
+            "eeprom": "eeprom/PA9496_ASM_P0D1_oak_4_lite_ff_usb.json",
+            "cdt": "OAK4-LITE-USB_R0",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_USB_generic",
+                "OAK_4_LITE_USB_generic",
+                "BURNIN_OAK_4_LITE_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-W-USB (PA9496-ASM P0D1)",
+            "description": "OAK-4-LITE-W-USB",
+            "eeprom": "eeprom/PA9496_ASM_P0D1_oak_4_lite_w_usb.json",
+            "cdt": "OAK4-LITE-USB_R0",
+            "board_config_file": "OAK-4-LITE-W.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_USB_generic",
+                "OAK_4_LITE_USB_generic",
+                "BURNIN_OAK_4_LITE_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-PRO-AF-USB (PA9496-ASM P0D1)",
+            "description": "OAK-4-LITE-PRO-AF-USB",
+            "eeprom": "eeprom/PA9496_ASM_P0D1_oak_4_lite_pro_af_usb.json",
+            "cdt": "OAK4-LITE-USB_R0",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_USB_generic",
+                "OAK_4_LITE_USB_generic",
+                "BURNIN_OAK_4_LITE_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-PRO-FF-USB (PA9496-ASM P0D1)",
+            "description": "OAK-4-LITE-PRO-FF-USB",
+            "eeprom": "eeprom/PA9496_ASM_P0D1_oak_4_lite_pro_ff_usb.json",
+            "cdt": "OAK4-LITE-USB_R0",
+            "board_config_file": "OAK-4-LITE.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_USB_generic",
+                "OAK_4_LITE_USB_generic",
+                "BURNIN_OAK_4_LITE_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-PRO-W-USB (PA9496-ASM P0D1)",
+            "description": "OAK-4-LITE-PRO-W-USB",
+            "eeprom": "eeprom/PA9496_ASM_P0D1_oak_4_lite_pro_w_usb.json",
+            "cdt": "OAK4-LITE-USB_R0",
+            "board_config_file": "OAK-4-LITE-W.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_USB_generic",
+                "OAK_4_LITE_USB_generic",
+                "BURNIN_OAK_4_LITE_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-TOF-AF-USB (PA9496-ASM P0D1)",
+            "description": "OAK-4-LITE-TOF-AF-USB",
+            "eeprom": "eeprom/PA9496_ASM_P0D1_oak_4_lite_tof_af_usb.json",
+            "cdt": "OAK4-LITE-USB_R0",
+            "board_config_file": "OAK-4-LITE-TOF.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_TOF_USB_generic",
+                "OAK_4_LITE_TOF_USB_generic",
+                "BURNIN_OAK_4_LITE_TOF_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-TOF-FF-USB (PA9496-ASM P0D1)",
+            "description": "OAK-4-LITE-TOF-FF-USB",
+            "eeprom": "eeprom/PA9496_ASM_P0D1_oak_4_lite_tof_ff_usb.json",
+            "cdt": "OAK4-LITE-USB_R0",
+            "board_config_file": "OAK-4-LITE-TOF.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_TOF_USB_generic",
+                "OAK_4_LITE_TOF_USB_generic",
+                "BURNIN_OAK_4_LITE_TOF_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        },
+        {
+            "title": "OAK-4-LITE-TOF-W-USB (PA9496-ASM P0D1)",
+            "description": "OAK-4-LITE-TOF-W-USB",
+            "eeprom": "eeprom/PA9496_ASM_P0D1_oak_4_lite_tof_w_usb.json",
+            "cdt": "OAK4-LITE-USB_R0",
+            "board_config_file": "OAK-4-LITE-TOF-W.json",
+            "test_suite": [
+                "TESTBED_OAK_4_LITE_TOF_USB_generic",
+                "OAK_4_LITE_TOF_USB_generic",
+                "BURNIN_OAK_4_LITE_TOF_USB_generic"
+            ],
+            "options": {
+                "device_shell_transport": "adb"
+            }
+        }
+    ]
+}
