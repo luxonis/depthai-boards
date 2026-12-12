@@ -1,0 +1,57 @@
+{
+    "board_config":
+    {
+        "name": "OAK-4-FFC",
+        "cameras":{
+            "CAM_A": {
+                "name": "color",
+                "type": "color"
+            },
+            "CAM_B": {
+                "name": "color",
+                "type": "color"
+            },
+            "CAM_C": {
+                "name": "color",
+                "type": "color"
+            }
+        },
+        "imuExtrinsics":
+        {   
+            "sensors":{ 
+                "LSM6DSV": {
+                    "name" : "LSM6DSOX",
+                    "extrinsics": {
+                        "to_cam": "CAM_A",
+                        "specTranslation": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                            },
+                        "rotationMatrix": [
+                            [1, 0, 0],
+                            [0, 1, 0],
+                            [0, 0, 1]
+                            ]
+                    }
+                },
+                "AK099": {
+                    "name" : "AK09916",
+                    "extrinsics": { 
+                        "to_cam": "CAM_A",
+                        "specTranslation": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                            },
+                        "rotationMatrix": [
+                            [1, 0, 0],
+                            [0, 1, 0],
+                            [0, 0, 1]
+                            ]
+                    }
+                }
+            }
+        }
+    }
+}
