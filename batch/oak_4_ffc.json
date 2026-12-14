@@ -1,0 +1,74 @@
+{
+    "title": "OAK-4-FFC",
+    "description": "OAK-4-FFC",
+    "image": "images/oak_4_ffc.jpg",
+    "test_type": "OAK-4-FFC",
+    "os": "PRODUCTION/luxonis_os_rvc4-1.48.0.tar.xz",
+    "options": {
+        "imu": true,
+        "platform": "rvc4",
+        "button_gpio": 43,
+        "environment": {
+            "flashing": "dai_v3",
+            "testing": "dai_v3"
+        },
+        "ssh_password": "oelinux123",
+        "flash_mac_address": {
+            "generating_method": "database_sourced",
+            "config": {
+                "prefix": "44:A9:2C:30:70:00",
+                "prefix_bits": 36,
+                "region_id": "RVC4_OAK-4-LITE_01"
+            }
+        }
+    },
+    "test_suite_details": {
+        "TESTBED_OAK_4_FFC_generic": {
+            "test_suite_mode": "functional-test"
+        },
+        "OAK_4_FFC_generic": {
+            "test_suite_mode": "functional-test"
+        },
+        "TEST_STATION_OAK_4_FFC_generic": {
+            "test_suite_mode": "electrical-test"
+        }
+    },
+    "variants": [
+        {
+            "title": "OAK-4-FFC (BK3498-ASM P0D0)",
+            "description": "OAK-4-FFC",
+            "eeprom": "eeprom/BK3498-ASM_P0D0_oak_4_ffc.json",
+            "cdt": "OAK4-FFC_R0",
+            "board_config_file": "OAK-4-FFC.json",
+            "test_suite": [
+                "TESTBED_OAK_4_FFC_generic",
+                "OAK_4_FFC_generic",
+                "TEST_STATION_OAK_4_FFC_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-FFC (BK3498-ASM P1D0)",
+            "description": "OAK-4-FFC",
+            "eeprom": "eeprom/BK3498-ASM_P1D0_oak_4_ffc.json",
+            "cdt": "OAK4-FFC_R1",
+            "board_config_file": "OAK-4-FFC.json",
+            "test_suite": [
+                "TESTBED_OAK_4_FFC_generic",
+                "OAK_4_FFC_generic",
+                "TEST_STATION_OAK_4_FFC_generic"
+            ]
+        },
+        {
+            "title": "OAK-4-FFC (BK3498-ASM P1D1)",
+            "description": "OAK-4-FFC",
+            "eeprom": "eeprom/BK3498-ASM_P1D1_oak_4_ffc.json",
+            "cdt": "OAK4-FFC_R2",
+            "board_config_file": "OAK-4-FFC.json",
+            "test_suite": [
+                "TESTBED_OAK_4_FFC_generic",
+                "OAK_4_FFC_generic",
+                "TEST_STATION_OAK_4_FFC_generic"
+            ]
+        }
+    ]
+}
