@@ -109,6 +109,7 @@
                 "BURNIN_OAK_4_LITE_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -124,6 +125,7 @@
                 "BURNIN_OAK_4_LITE_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -139,6 +141,7 @@
                 "BURNIN_OAK_4_LITE_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -190,6 +193,7 @@
                 "BURNIN_OAK_4_LITE_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -205,6 +209,7 @@
                 "BURNIN_OAK_4_LITE_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -220,6 +225,7 @@
                 "BURNIN_OAK_4_LITE_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -271,6 +277,7 @@
                 "BURNIN_OAK_4_LITE_TOF_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -286,6 +293,7 @@
                 "BURNIN_OAK_4_LITE_TOF_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -301,6 +309,7 @@
                 "BURNIN_OAK_4_LITE_TOF_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -352,6 +361,7 @@
                 "BURNIN_OAK_4_LITE_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -367,6 +377,7 @@
                 "BURNIN_OAK_4_LITE_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -382,6 +393,7 @@
                 "BURNIN_OAK_4_LITE_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -433,6 +445,7 @@
                 "BURNIN_OAK_4_LITE_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -448,6 +461,7 @@
                 "BURNIN_OAK_4_LITE_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -463,6 +477,7 @@
                 "BURNIN_OAK_4_LITE_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -514,6 +529,7 @@
                 "BURNIN_OAK_4_LITE_TOF_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -529,6 +545,7 @@
                 "BURNIN_OAK_4_LITE_TOF_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -544,6 +561,7 @@
                 "BURNIN_OAK_4_LITE_TOF_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -667,6 +685,7 @@
                 "BURNIN_OAK_4_LITE_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -682,6 +701,7 @@
                 "BURNIN_OAK_4_LITE_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -697,6 +717,7 @@
                 "BURNIN_OAK_4_LITE_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -712,6 +733,7 @@
                 "BURNIN_OAK_4_LITE_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -727,6 +749,7 @@
                 "BURNIN_OAK_4_LITE_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -742,6 +765,7 @@
                 "BURNIN_OAK_4_LITE_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -757,6 +781,7 @@
                 "BURNIN_OAK_4_LITE_TOF_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -772,6 +797,7 @@
                 "BURNIN_OAK_4_LITE_TOF_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         },
@@ -787,6 +813,7 @@
                 "BURNIN_OAK_4_LITE_TOF_USB_generic"
             ],
             "options": {
+                "flash_mac_address": null,
                 "device_shell_transport": "adb"
             }
         }
