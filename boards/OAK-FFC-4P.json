@@ -19,26 +19,6 @@
                 "name": "color",
                 "type": "color"
             }
-        },
-        "imuExtrinsics": {
-            "sensors": {
-                "BNO": {
-                    "name": "BNO086",
-                    "extrinsics": {
-                        "to_cam": "CAM_A",
-                        "specTranslation": {
-                            "x": 0.0,
-                            "y": 0.0,
-                            "z": 0.0
-                        },
-                        "rotationMatrix": [
-                            [0, -1, 0],
-                            [-1, 0, 0],
-                            [0, 0, -1]
-                        ]
-                    }
-                }
-            }
         }
     }
 }
